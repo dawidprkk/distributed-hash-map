@@ -1,4 +1,4 @@
-package com.company;
+package distributedmap;
 
 public interface SimpleStringMap {
 
